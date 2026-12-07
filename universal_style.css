@@ -10,8 +10,22 @@ a {
     color: rgb(102, 184, 184);
 }
 
-#navigation a {
+nav {
+    background-color: darkslategray;
+}
+
+nav a {
     color: rgb(145, 164, 247);
+}
+
+#NOTICE_NOINFO {
+    background-color: goldenrod;
+    text-align: center;
+}
+
+#NOTICE_WIP {
+    background-color: darkkhaki;
+    text-align: center;
 }
 
 table, th, td {
