@@ -21,6 +21,10 @@ table, th, td {
     background-color: white;
 }
 
+table {
+    border: 5px solid darkgray;
+}
+
 tr {
     border-bottom: 1px solid lightgray;
 }
