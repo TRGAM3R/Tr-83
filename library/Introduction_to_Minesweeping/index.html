@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../../universal_style.css">
+        <link rel="icon" type="image/x-icon" href="../../assets/Tr.png">
+        <script src="../../navigation.js"></script>
+        <script src="../../notice_placeholder.js"></script>
+    </head>
+    <body>
+        <script>createPlaceholder()</script>
+        <script>
+            createNavigation('<a href="../../index.html">Tr-83</a>/<a href="../index.html">library</a>/<b>Introduction_to_Minesweeping</b>');
+        </script>
+        <h1>Introduction to minesweeping</h1>
+        <p>In this page, you will be tought on how to play Minesweeper beyond understanding the fundamentals</p>
+        <h2>Basics</h2>
+        <p>Minesweeper has one simple rules, the numbers indicate exactly how many mines in the 8 surounding tiles</p>
+        <div id="mines">
+            <p>⬜⬜⬜</p>
+            <p>⬜1️⃣⬜</p>
+            <p>⬜⬜⬜</p>
+        </div>
+        <p>Here the tile indicates there is 1 mines in the 8 empty tiles</p>
+        <p>You may think that this information alone isn't particularly helpful, therfor knowing what exactly it means is helpful, the numbers only applies how many empty space there is, this allows a basic pattern, if there is equal amount of empty space as the tile number, all of the empty space is a mine</p>
+        <div id="mines">
+            <p>1️⃣1️⃣⬜</p>
+            <p>2️⃣1️⃣1️⃣</p>
+            <p>1️⃣1️⃣1️⃣</p>
+        </div>
+        <p>Focus at the 1 in the center, here we see it is exposed to only 1 empty tile (which in this case, is at the top right corner), which means that there is a mine in the top right corner</p>
+        <p>The numbers on the tiles states that there is EXACTLY that amount of mines, which means there is no more than the amount stated, this can be used for your advantage</p>
+        <div id="mines">
+            <p>1️⃣1️⃣🟥🟩⬜</p>
+            <p>2️⃣1️⃣1️⃣🟩⬜</p>
+            <p>1️⃣1️⃣1️⃣🟩⬜</p>
+            <p>⬜⬜⬜⬜⬜</p>
+            <p>⬜⬜⬜⬜⬜</p>
+        </div>
+        <p>Here we see that the 1-tile next to the 1 in the center of previous example is already touching a tile we know is a mine, therefor the tiles highlighted as green are safe</p>
+        <h2>Some patterns</h2>
+        <p>Some patterns can be remembered by its looks, some can be remembered by its theory, here are some basic patterns</p>
+        <div id="mines">
+            <p>⬜🟨1️⃣1️⃣🟥1️⃣1️⃣</p>
+            <p>⬜🟨2️⃣1️⃣1️⃣1️⃣1️⃣</p>
+            <p>⬜🟥1️⃣1️⃣1️⃣0️⃣1️⃣</p>
+            <p>⬜⬜⬜⬜1️⃣1️⃣1️⃣</p>
+            <p>⬜⬜⬜⬜⬜⬜⬜</p>
+        </div>
+        <p>Look at these highlighted (yellow) tiles, they both are touching the 1-tile, it means it contains exactly 1 mine, and not 2, this means that the only available empty tile of 2 is a mine</p>
+        <div id="mines">
+            <p>⬜🟥1️⃣1️⃣🟥1️⃣1️⃣</p>
+            <p>⬜⬜2️⃣1️⃣1️⃣1️⃣1️⃣</p>
+            <p>⬜🟥1️⃣1️⃣1️⃣0️⃣1️⃣</p>
+            <p>⬜⬜⬜⬜1️⃣1️⃣1️⃣</p>
+            <p>⬜⬜⬜⬜⬜⬜⬜</p>
+        </div>
+        <p>The same can be applied the other direction, making the 1-2-1 pattern</p>
+        <div id="mines">
+            <p>⬛⬛⬛⬛⬛⬛⬛⬛⬛</p>
+            <p>⬜🟥1️⃣1️⃣🟥1️⃣1️⃣🟨⬜</p>
+            <p>⬜⬜2️⃣1️⃣1️⃣1️⃣1️⃣🟨⬜</p>
+            <p>⬜🟥1️⃣1️⃣1️⃣0️⃣1️⃣🟩⬜</p>
+            <p>⬜⬜⬜⬜1️⃣1️⃣1️⃣⬜⬜</p>
+            <p>⬜⬜⬜⬜⬜⬜⬜⬜⬜</p>
+        </div>
+        <p>Look at the top 1-tile touching the highlighted tiles, it only has access to 2 tiles, now look at the 1-tile below that, it also touches the highlighted tiles, this means its mine must be within those yellow tiles, which makes the other tile safe to uncover</p>
+        <div id="mines">
+            <p>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛</p>
+            <p>⬜🟥1️⃣1️⃣🟥1️⃣1️⃣⬜⬜⬜⬜</p>
+            <p>⬜⬜2️⃣1️⃣1️⃣1️⃣1️⃣🟨🟩⬜⬜</p>
+            <p>⬜🟥1️⃣1️⃣1️⃣0️⃣1️⃣1️⃣🟩⬜⬜</p>
+            <p>⬜⬜⬜⬜1️⃣1️⃣1️⃣🟨🟩⬜⬜</p>
+            <p>⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜</p>
+        </div>
+        <p>Here we see that the 1-tile next to the 0 is touching only 2 tiles, which means one of them is a mine, the 1-tile next to it also touches both of them, which makes the rest of the space safe to uncover</p>
+        <div id="mines">
+            <p>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛</p>
+            <p>⬜🟥1️⃣1️⃣🟥1️⃣1️⃣⬜⬜⬜⬜</p>
+            <p>⬜⬜2️⃣1️⃣1️⃣1️⃣1️⃣🟨1️⃣🟩⬜</p>
+            <p>⬜🟥1️⃣1️⃣1️⃣0️⃣1️⃣1️⃣1️⃣🟩⬜</p>
+            <p>⬜⬜⬜⬜1️⃣1️⃣1️⃣🟨1️⃣🟩⬜</p>
+            <p>⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜</p>
+        </div>
+        <p>The same logic can be applied the the center 1-tile we just revealed</p>
+    </body>
+</html>

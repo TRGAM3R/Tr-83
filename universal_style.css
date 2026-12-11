@@ -28,6 +28,11 @@ nav a {
     text-align: center;
 }
 
+#NOTICE_PLACEHOLDER {
+    background-color: darkblue;
+    text-align: center;
+}
+
 table, th, td {
     color: black;
     border-collapse: collapse;
@@ -43,4 +48,21 @@ tr {
     border-bottom: 1px solid lightgray;
 }
 
-/* temp comment
+#tableR table {
+    float: right;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+figure {
+    float: right;
+    color: black;
+    background-color: white;
+    border: 5px solid darkgrey;
+    padding: 10px;
+    font-size: 12px;
+}
+
+#mines p {
+    margin: 0px;
+}
