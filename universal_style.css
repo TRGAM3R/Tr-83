@@ -4,7 +4,9 @@ body {
     color: white;
 }
 img {
-    height: 250px;
+    max-width: 100%;
+    max-height: 250px;
+    height: auto;
 }
 a {
     color: rgb(102, 184, 184);

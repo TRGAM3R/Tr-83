@@ -10,15 +10,40 @@
         <link rel="icon" type="image/x-icon" href="assets/Tr.png">
         <script src="navigation.js"></script>
         <script src="notice_wip.js"></script>
+        <style>
+            #goog {
+                position: absolute;
+                left: 1000px;
+                z-index: 1;
+                animation-name: jumping-goog;
+                animation-duration: 0.5s;
+                animation-timing-function: ease-out;
+                animation-fill-mode: forwards;
+                animation-iteration-count: infinite;
+                animation-direction: alternate;
+            }
+
+            @keyframes jumping-goog {
+                0% {
+                    top: 600px;
+                }
+
+                100% {
+                    top: 400px;
+                }
+            }
+        </style>
     </head>
     <body>
         <script>createWip();</script>
         <script>
             createNavigation("<b>Tr-83</b>");
         </script>
+        <div id="goog" style="width: 100px;">
+            <img src="assets/goog.png" alt="">
+        </div>
         <h1>Greetings!</h1>
         <p>This is my website! Made as a side-project and for those who wish to know more about me. This page is mainly empty, try finding some <a href="library/index.html">links</a>!</p>
-        <img src="assets/goog.png" alt="A white and gray cat with the subtitle goog">
         <p>I am known as Tr (specifically Tr, not TR!), who just, loves to do stuff, mainly gaming and scripting</p>
         <p>If you wish to know more about Tr, go <a href="about_Tr/index.html">here</a>!</p>
         <p>If anything looks too big, <b>please complain!</b> I use 100% zoom (for reference, the default zoom for many devices is 150%)</p>
